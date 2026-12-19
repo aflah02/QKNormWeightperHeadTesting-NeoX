@@ -1,0 +1,84 @@
+Python 3.10.12 Torch 2.3.0a0+ebedce2 CUDA 12.3 DeepSpeed 0.16.5+0c91f204 Transformers 4.51.3
+GPUs ['NVIDIA H100 PCIe']
+[2026-12-19 20:03:53,575] [INFO] [real_accelerator.py:239:get_accelerator] Setting ds_accelerator to cuda (auto detect)
+df: /tmp/.triton/autotune: No such file or directory
+For s3 checkpointing, please install boto3 either using requirements/requirements-s3.txt or https://github.com/boto/boto3
+For s3 checkpointing, please install hf_transfer either using requirements/requirements-s3.txt or https://github.com/huggingface/hf_transfer
+Unable to import Mamba kernels. Install them from our requirements/requirements-mamba.txt,     or directly from https://github.com/state-spaces/mamba
+[2026-12-19 20:04:04,312] [INFO] [comm.py:658:init_distributed] cdb=None
+[2026-12-19 20:04:04,313] [INFO] [comm.py:689:init_distributed] Initializing TorchBackend in DeepSpeed with backend nccl
+[W socket.cpp:697] [c10d] The IPv6 network addresses of (26b9838b9f86, 44983) cannot be retrieved (gai error: -3 - Temporary failure in name resolution).
+[W socket.cpp:697] [c10d] The IPv6 network addresses of (26b9838b9f86, 44983) cannot be retrieved (gai error: -3 - Temporary failure in name resolution).
+[W socket.cpp:697] [c10d] The IPv6 network addresses of (26b9838b9f86, 44983) cannot be retrieved (gai error: -3 - Temporary failure in name resolution).
+[W socket.cpp:697] [c10d] The IPv6 network addresses of (26b9838b9f86, 44983) cannot be retrieved (gai error: -3 - Temporary failure in name resolution).
+[W socket.cpp:697] [c10d] The IPv6 network addresses of (26b9838b9f86, 44983) cannot be retrieved (gai error: -3 - Temporary failure in name resolution).
+[W socket.cpp:697] [c10d] The IPv6 network addresses of (26b9838b9f86, 44983) cannot be retrieved (gai error: -3 - Temporary failure in name resolution).
+[W socket.cpp:697] [c10d] The IPv6 network addresses of (26b9838b9f86, 44983) cannot be retrieved (gai error: -3 - Temporary failure in name resolution).
+[W socket.cpp:697] [c10d] The IPv6 network addresses of (26b9838b9f86, 44983) cannot be retrieved (gai error: -3 - Temporary failure in name resolution).
+[W socket.cpp:697] [c10d] The IPv6 network addresses of (26b9838b9f86, 44983) cannot be retrieved (gai error: -3 - Temporary failure in name resolution).
+[W socket.cpp:697] [c10d] The IPv6 network addresses of (26b9838b9f86, 44983) cannot be retrieved (gai error: -3 - Temporary failure in name resolution).
+[W socket.cpp:697] [c10d] The IPv6 network addresses of (26b9838b9f86, 44983) cannot be retrieved (gai error: -3 - Temporary failure in name resolution).
+[W socket.cpp:697] [c10d] The IPv6 network addresses of (26b9838b9f86, 44983) cannot be retrieved (gai error: -3 - Temporary failure in name resolution).
+[W socket.cpp:697] [c10d] The IPv6 network addresses of (26b9838b9f86, 44983) cannot be retrieved (gai error: -3 - Temporary failure in name resolution).
+[W socket.cpp:697] [c10d] The IPv6 network addresses of (26b9838b9f86, 44983) cannot be retrieved (gai error: -3 - Temporary failure in name resolution).
+[W socket.cpp:697] [c10d] The IPv6 network addresses of (26b9838b9f86, 44983) cannot be retrieved (gai error: -3 - Temporary failure in name resolution).
+[W socket.cpp:697] [c10d] The IPv6 network addresses of (26b9838b9f86, 44983) cannot be retrieved (gai error: -3 - Temporary failure in name resolution).
+[W socket.cpp:697] [c10d] The IPv6 network addresses of (26b9838b9f86, 44983) cannot be retrieved (gai error: -3 - Temporary failure in name resolution).
+[W socket.cpp:697] [c10d] The IPv6 network addresses of (26b9838b9f86, 44983) cannot be retrieved (gai error: -3 - Temporary failure in name resolution).
+[W socket.cpp:697] [c10d] The IPv6 network addresses of (26b9838b9f86, 44983) cannot be retrieved (gai error: -3 - Temporary failure in name resolution).
+[W socket.cpp:697] [c10d] The IPv6 network addresses of (26b9838b9f86, 44983) cannot be retrieved (gai error: -3 - Temporary failure in name resolution).
+[W socket.cpp:697] [c10d] The IPv6 network addresses of (26b9838b9f86, 44983) cannot be retrieved (gai error: -3 - Temporary failure in name resolution).
+[W socket.cpp:697] [c10d] The IPv6 network addresses of (26b9838b9f86, 44983) cannot be retrieved (gai error: -3 - Temporary failure in name resolution).
+[W socket.cpp:697] [c10d] The IPv6 network addresses of (26b9838b9f86, 44983) cannot be retrieved (gai error: -3 - Temporary failure in name resolution).
+[W socket.cpp:697] [c10d] The IPv6 network addresses of (26b9838b9f86, 44983) cannot be retrieved (gai error: -3 - Temporary failure in name resolution).
+[W socket.cpp:697] [c10d] The IPv6 network addresses of (26b9838b9f86, 44983) cannot be retrieved (gai error: -3 - Temporary failure in name resolution).
+[W socket.cpp:697] [c10d] The IPv6 network addresses of (26b9838b9f86, 44983) cannot be retrieved (gai error: -3 - Temporary failure in name resolution).
+[W socket.cpp:697] [c10d] The IPv6 network addresses of (26b9838b9f86, 44983) cannot be retrieved (gai error: -3 - Temporary failure in name resolution).
+[W socket.cpp:697] [c10d] The IPv6 network addresses of (26b9838b9f86, 44983) cannot be retrieved (gai error: -3 - Temporary failure in name resolution).
+[W socket.cpp:697] [c10d] The IPv6 network addresses of (26b9838b9f86, 44983) cannot be retrieved (gai error: -3 - Temporary failure in name resolution).
+[W socket.cpp:697] [c10d] The IPv6 network addresses of (26b9838b9f86, 44983) cannot be retrieved (gai error: -3 - Temporary failure in name resolution).
+[W socket.cpp:697] [c10d] The IPv6 network addresses of (26b9838b9f86, 44983) cannot be retrieved (gai error: -3 - Temporary failure in name resolution).
+[W socket.cpp:697] [c10d] The IPv6 network addresses of (26b9838b9f86, 44983) cannot be retrieved (gai error: -3 - Temporary failure in name resolution).
+[W socket.cpp:697] [c10d] The IPv6 network addresses of (26b9838b9f86, 44983) cannot be retrieved (gai error: -3 - Temporary failure in name resolution).
+[W socket.cpp:697] [c10d] The IPv6 network addresses of (26b9838b9f86, 44983) cannot be retrieved (gai error: -3 - Temporary failure in name resolution).
+[W socket.cpp:697] [c10d] The IPv6 network addresses of (26b9838b9f86, 44983) cannot be retrieved (gai error: -3 - Temporary failure in name resolution).
+[W socket.cpp:697] [c10d] The IPv6 network addresses of (26b9838b9f86, 44983) cannot be retrieved (gai error: -3 - Temporary failure in name resolution).
+[W socket.cpp:697] [c10d] The IPv6 network addresses of (26b9838b9f86, 44983) cannot be retrieved (gai error: -3 - Temporary failure in name resolution).
+[W socket.cpp:697] [c10d] The IPv6 network addresses of (26b9838b9f86, 44983) cannot be retrieved (gai error: -3 - Temporary failure in name resolution).
+[W socket.cpp:697] [c10d] The IPv6 network addresses of (26b9838b9f86, 44983) cannot be retrieved (gai error: -3 - Temporary failure in name resolution).
+[W socket.cpp:697] [c10d] The IPv6 network addresses of (26b9838b9f86, 44983) cannot be retrieved (gai error: -3 - Temporary failure in name resolution).
+[W socket.cpp:697] [c10d] The IPv6 network addresses of (26b9838b9f86, 44983) cannot be retrieved (gai error: -3 - Temporary failure in name resolution).
+[W socket.cpp:697] [c10d] The IPv6 network addresses of (26b9838b9f86, 44983) cannot be retrieved (gai error: -3 - Temporary failure in name resolution).
+[W socket.cpp:697] [c10d] The IPv6 network addresses of (26b9838b9f86, 44983) cannot be retrieved (gai error: -3 - Temporary failure in name resolution).
+[W socket.cpp:697] [c10d] The IPv6 network addresses of (26b9838b9f86, 44983) cannot be retrieved (gai error: -3 - Temporary failure in name resolution).
+[W socket.cpp:697] [c10d] The IPv6 network addresses of (26b9838b9f86, 44983) cannot be retrieved (gai error: -3 - Temporary failure in name resolution).
+[W socket.cpp:697] [c10d] The IPv6 network addresses of (26b9838b9f86, 44983) cannot be retrieved (gai error: -3 - Temporary failure in name resolution).
+[W socket.cpp:697] [c10d] The IPv6 network addresses of (26b9838b9f86, 44983) cannot be retrieved (gai error: -3 - Temporary failure in name resolution).
+[W socket.cpp:697] [c10d] The IPv6 network addresses of (26b9838b9f86, 44983) cannot be retrieved (gai error: -3 - Temporary failure in name resolution).
+[W socket.cpp:697] [c10d] The IPv6 network addresses of (26b9838b9f86, 44983) cannot be retrieved (gai error: -3 - Temporary failure in name resolution).
+[W socket.cpp:697] [c10d] The IPv6 network addresses of (26b9838b9f86, 44983) cannot be retrieved (gai error: -3 - Temporary failure in name resolution).
+[W socket.cpp:697] [c10d] The IPv6 network addresses of (26b9838b9f86, 44983) cannot be retrieved (gai error: -3 - Temporary failure in name resolution).
+[2026-12-19 20:04:55,306] torch.distributed.elastic.agent.server.api: [WARNING] Received Signals.SIGTERM death signal, shutting down workers
+[2026-12-19 20:04:55,306] torch.distributed.elastic.multiprocessing.api: [WARNING] Sending process 80 closing signal SIGTERM
+Traceback (most recent call last):
+  File "/usr/local/bin/torchrun", line 8, in <module>
+    sys.exit(main())
+  File "/usr/local/lib/python3.10/dist-packages/torch/distributed/elastic/multiprocessing/errors/__init__.py", line 347, in wrapper
+    return f(*args, **kwargs)
+  File "/usr/local/lib/python3.10/dist-packages/torch/distributed/run.py", line 812, in main
+    run(args)
+  File "/usr/local/lib/python3.10/dist-packages/torch/distributed/run.py", line 803, in run
+    elastic_launch(
+  File "/usr/local/lib/python3.10/dist-packages/torch/distributed/launcher/api.py", line 135, in __call__
+    return launch_agent(self._config, self._entrypoint, list(args))
+  File "/usr/local/lib/python3.10/dist-packages/torch/distributed/launcher/api.py", line 259, in launch_agent
+    result = agent.run()
+  File "/usr/local/lib/python3.10/dist-packages/torch/distributed/elastic/metrics/api.py", line 123, in wrapper
+    result = f(*args, **kwargs)
+  File "/usr/local/lib/python3.10/dist-packages/torch/distributed/elastic/agent/server/api.py", line 727, in run
+    result = self._invoke_run(role)
+  File "/usr/local/lib/python3.10/dist-packages/torch/distributed/elastic/agent/server/api.py", line 868, in _invoke_run
+    time.sleep(monitor_interval)
+  File "/usr/local/lib/python3.10/dist-packages/torch/distributed/elastic/multiprocessing/api.py", line 62, in _terminate_process_handler
+    raise SignalException(f"Process {os.getpid()} got signal: {sigval}", sigval=sigval)
+torch.distributed.elastic.multiprocessing.api.SignalException: Process 1 got signal: 15

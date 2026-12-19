@@ -1,0 +1,64 @@
+Python 3.10.12 Torch 2.3.0a0+ebedce2 CUDA 12.3 DeepSpeed 0.16.5+0c91f204 Transformers 4.51.3
+GPUs ['NVIDIA H100 PCIe', 'NVIDIA H100 PCIe']
+============================= test session starts ==============================
+platform linux -- Python 3.10.12, pytest-8.0.0, pluggy-1.4.0 -- /usr/bin/python
+hypothesis profile 'default' -> database=DirectoryBasedExampleDatabase('/tmp/tmp.1jagt0RkcK/.hypothesis/examples')
+rootdir: /tmp/tmp.1jagt0RkcK/tests
+configfile: pytest.ini
+plugins: shard-0.1.2, hypothesis-5.35.1, flakefinder-1.1.0, xdist-3.5.0, rerunfailures-13.0, xdoctest-1.0.2
+collecting ... collected 40 items
+Running 40 items in this shard: unit/test_qk_layernorm.py::test_qk_norm_sharing_accepts_compatible_configuration[None-False], unit/test_qk_layernorm.py::test_qk_norm_sharing_accepts_compatible_configuration[4-True], unit/test_qk_layernorm.py::test_qk_norm_sharing_accepts_compatible_configuration[2-True], unit/test_qk_layernorm.py::test_qk_norm_sharing_rejects_different_sizes, unit/test_qk_layernorm.py::test_qk_norm_across_tp_validation_accepts_opt_in, unit/test_qk_layernorm.py::test_qk_norm_across_tp_validation_rejects_incompatible_options[False-across_heads-use_qk_norm=True], unit/test_qk_layernorm.py::test_qk_norm_across_tp_validation_rejects_incompatible_options[True-per_head-qk_norm_type='across_heads'], unit/test_qk_layernorm.py::test_qk_norm_validation_rejects_unknown_type, unit/test_qk_layernorm.py::test_qk_norm_across_tp_rejects_internal_statistics_kernels[overrides0-Transformer Engine], unit/test_qk_layernorm.py::test_qk_norm_across_tp_rejects_internal_statistics_kernels[overrides1-Transformer Engine], unit/test_qk_layernorm.py::test_qk_norm_across_tp_rejects_internal_statistics_kernels[overrides2-rmsnorm_fusion=True], unit/test_qk_layernorm.py::test_qk_norm_across_tp_rejects_internal_statistics_kernels[overrides3-layernorm_fusion=True], unit/test_qk_layernorm.py::test_explicit_qk_norm_allows_te_model_norm_with_cross_tp_stats, unit/test_qk_layernorm.py::test_get_norm_allows_qk_norm_to_override_model_norm, unit/test_qk_layernorm.py::test_qk_norm_options_require_qk_norm_to_be_enabled[overrides0], unit/test_qk_layernorm.py::test_qk_norm_options_require_qk_norm_to_be_enabled[overrides1], unit/test_qk_layernorm.py::test_qk_norm_options_require_qk_norm_to_be_enabled[overrides2], unit/test_qk_layernorm.py::test_qk_norm_rejects_transformer_engine_attention, unit/test_qk_layernorm.py::test_renamed_use_qk_layernorm_is_rejected, unit/test_qk_layernorm.py::test_qk_norm_rejects_invalid_per_head_weights[overrides0-qk_norm_type='per_head'], unit/test_qk_layernorm.py::test_qk_norm_rejects_invalid_per_head_weights[overrides1-qk_norm_separate=True], unit/test_qk_layernorm.py::test_qk_norm_rejects_invalid_per_head_weights[overrides2-'scalenorm'], unit/test_qk_layernorm.py::test_qk_norm_rejects_invalid_per_head_weights[overrides3-layernorm_fusion=False], unit/test_qk_layernorm.py::test_qk_norm_rejects_invalid_per_head_weights[overrides4-rmsnorm_fusion=False], unit/test_qk_layernorm.py::test_qk_norm_checkpoint_records_per_head_weights_only_when_enabled, unit/test_qk_layernorm.py::test_hf_export_rejects_per_head_qk_weights[neox], unit/test_qk_layernorm.py::test_hf_export_rejects_per_head_qk_weights[llama], unit/test_qk_layernorm.py::test_hf_export_rejects_per_head_qk_weights[mistral], unit/test_qk_layernorm.py::test_qk_norm_tp_grad_handling[per_head-rmsnorm-False-2-True-False], unit/test_qk_layernorm.py::test_qk_norm_tp_grad_handling[across_heads-rmsnorm-False-2-False-True], unit/test_qk_layernorm.py::test_qk_norm_tp_grad_handling[across_heads-rmsnorm-True-2-False-True], unit/test_qk_layernorm.py::test_qk_norm_tp_grad_handling[across_heads-scalenorm-True-2-False-False], unit/test_qk_layernorm.py::test_qk_norm_tp_grad_handling[per_head-rmsnorm-False-1-False-False], unit/test_qk_layernorm.py::test_qk_rmsnorm_across_tp_packs_stats_into_one_collective, unit/test_qk_layernorm.py::test_qk_norm_layernorm_across_tp_packs_stats_into_one_collective, unit/test_qk_layernorm.py::test_non_parametric_layernorm_across_tp_has_no_affine, unit/test_qk_layernorm.py::test_qk_scalenorm_across_tp_packs_stats_into_one_collective, unit/test_qk_layernorm.py::test_qk_norm_across_tp_matches_full_projection_forward_and_backward, unit/test_qk_layernorm.py::test_qk_scalenorm_across_tp_matches_full_projection_near_zero, unit/test_qk_layernorm.py::test_qk_norm_grads_are_synced_per_mode_across_tp
+
+tests/unit/test_qk_layernorm.py::test_qk_norm_sharing_accepts_compatible_configuration[None-False] PASSED [  2%]
+tests/unit/test_qk_layernorm.py::test_qk_norm_sharing_accepts_compatible_configuration[4-True] PASSED [  5%]
+tests/unit/test_qk_layernorm.py::test_qk_norm_sharing_accepts_compatible_configuration[2-True] PASSED [  7%]
+tests/unit/test_qk_layernorm.py::test_qk_norm_sharing_rejects_different_sizes PASSED [ 10%]
+tests/unit/test_qk_layernorm.py::test_qk_norm_across_tp_validation_accepts_opt_in PASSED [ 12%]
+tests/unit/test_qk_layernorm.py::test_qk_norm_across_tp_validation_rejects_incompatible_options[False-across_heads-use_qk_norm=True] PASSED [ 15%]
+tests/unit/test_qk_layernorm.py::test_qk_norm_across_tp_validation_rejects_incompatible_options[True-per_head-qk_norm_type='across_heads'] PASSED [ 17%]
+tests/unit/test_qk_layernorm.py::test_qk_norm_validation_rejects_unknown_type PASSED [ 20%]
+tests/unit/test_qk_layernorm.py::test_qk_norm_across_tp_rejects_internal_statistics_kernels[overrides0-Transformer Engine] PASSED [ 22%]
+tests/unit/test_qk_layernorm.py::test_qk_norm_across_tp_rejects_internal_statistics_kernels[overrides1-Transformer Engine] PASSED [ 25%]
+tests/unit/test_qk_layernorm.py::test_qk_norm_across_tp_rejects_internal_statistics_kernels[overrides2-rmsnorm_fusion=True] PASSED [ 27%]
+tests/unit/test_qk_layernorm.py::test_qk_norm_across_tp_rejects_internal_statistics_kernels[overrides3-layernorm_fusion=True] PASSED [ 30%]
+tests/unit/test_qk_layernorm.py::test_explicit_qk_norm_allows_te_model_norm_with_cross_tp_stats PASSED [ 32%]
+tests/unit/test_qk_layernorm.py::test_get_norm_allows_qk_norm_to_override_model_norm PASSED [ 35%]
+tests/unit/test_qk_layernorm.py::test_qk_norm_options_require_qk_norm_to_be_enabled[overrides0] PASSED [ 37%]
+tests/unit/test_qk_layernorm.py::test_qk_norm_options_require_qk_norm_to_be_enabled[overrides1] PASSED [ 40%]
+tests/unit/test_qk_layernorm.py::test_qk_norm_options_require_qk_norm_to_be_enabled[overrides2] PASSED [ 42%]
+tests/unit/test_qk_layernorm.py::test_qk_norm_rejects_transformer_engine_attention PASSED [ 45%]
+tests/unit/test_qk_layernorm.py::test_renamed_use_qk_layernorm_is_rejected PASSED [ 47%]
+tests/unit/test_qk_layernorm.py::test_qk_norm_rejects_invalid_per_head_weights[overrides0-qk_norm_type='per_head'] PASSED [ 50%]
+tests/unit/test_qk_layernorm.py::test_qk_norm_rejects_invalid_per_head_weights[overrides1-qk_norm_separate=True] PASSED [ 52%]
+tests/unit/test_qk_layernorm.py::test_qk_norm_rejects_invalid_per_head_weights[overrides2-'scalenorm'] PASSED [ 55%]
+tests/unit/test_qk_layernorm.py::test_qk_norm_rejects_invalid_per_head_weights[overrides3-layernorm_fusion=False] PASSED [ 57%]
+tests/unit/test_qk_layernorm.py::test_qk_norm_rejects_invalid_per_head_weights[overrides4-rmsnorm_fusion=False] PASSED [ 60%]
+tests/unit/test_qk_layernorm.py::test_qk_norm_checkpoint_records_per_head_weights_only_when_enabled PASSED [ 62%]
+tests/unit/test_qk_layernorm.py::test_hf_export_rejects_per_head_qk_weights[neox] PASSED [ 65%]
+tests/unit/test_qk_layernorm.py::test_hf_export_rejects_per_head_qk_weights[llama] PASSED [ 67%]
+tests/unit/test_qk_layernorm.py::test_hf_export_rejects_per_head_qk_weights[mistral] PASSED [ 70%]
+tests/unit/test_qk_layernorm.py::test_qk_norm_tp_grad_handling[per_head-rmsnorm-False-2-True-False] PASSED [ 72%]
+tests/unit/test_qk_layernorm.py::test_qk_norm_tp_grad_handling[across_heads-rmsnorm-False-2-False-True] PASSED [ 75%]
+tests/unit/test_qk_layernorm.py::test_qk_norm_tp_grad_handling[across_heads-rmsnorm-True-2-False-True] PASSED [ 77%]
+tests/unit/test_qk_layernorm.py::test_qk_norm_tp_grad_handling[across_heads-scalenorm-True-2-False-False] PASSED [ 80%]
+tests/unit/test_qk_layernorm.py::test_qk_norm_tp_grad_handling[per_head-rmsnorm-False-1-False-False] PASSED [ 82%]
+tests/unit/test_qk_layernorm.py::test_qk_rmsnorm_across_tp_packs_stats_into_one_collective PASSED [ 85%]
+tests/unit/test_qk_layernorm.py::test_qk_norm_layernorm_across_tp_packs_stats_into_one_collective PASSED [ 87%]
+tests/unit/test_qk_layernorm.py::test_non_parametric_layernorm_across_tp_has_no_affine PASSED [ 90%]
+tests/unit/test_qk_layernorm.py::test_qk_scalenorm_across_tp_packs_stats_into_one_collective PASSED [ 92%]
+tests/unit/test_qk_layernorm.py::test_qk_norm_across_tp_matches_full_projection_forward_and_backward PASSED [ 95%]
+tests/unit/test_qk_layernorm.py::test_qk_scalenorm_across_tp_matches_full_projection_near_zero PASSED [ 97%]
+tests/unit/test_qk_layernorm.py::test_qk_norm_grads_are_synced_per_mode_across_tp PASSED [100%]
+
+=============================== warnings summary ===============================
+unit/test_qk_layernorm.py::test_qk_norm_sharing_accepts_compatible_configuration[None-False]
+  /tmp/tmp.1jagt0RkcK/tests/conftest.py:43: UserWarning: Running test without verifying torch version, please provide an expected torch version with --torch_ver
+    warnings.warn(
+
+unit/test_qk_layernorm.py::test_qk_norm_sharing_accepts_compatible_configuration[None-False]
+  /tmp/tmp.1jagt0RkcK/tests/conftest.py:52: UserWarning: Running test without verifying cuda version, please provide an expected cuda version with --cuda_ver
+    warnings.warn(
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+------------------- generated xml file: /results/pytest.xml --------------------
+======================= 40 passed, 2 warnings in 46.89s ========================

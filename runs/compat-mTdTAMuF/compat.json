@@ -1,0 +1,63 @@
+{
+  "upstream_main_shared": {
+    "weight_shape": [
+      16
+    ],
+    "stored_attention_norms": {
+      "qk_norm": {
+        "norm": "layernorm",
+        "epsilon": 1e-05,
+        "type": "per_head",
+        "across_tp": false,
+        "separate": true
+      },
+      "v_norm": null
+    },
+    "weights_restored_exactly": true,
+    "load_error": null
+  },
+  "original_fork_per_head": {
+    "weight_shape": [
+      4,
+      16
+    ],
+    "stored_attention_norms": null,
+    "weights_restored_exactly": true,
+    "load_error": null
+  },
+  "rebased_head_shared": {
+    "weight_shape": [
+      16
+    ],
+    "stored_attention_norms": {
+      "qk_norm": {
+        "norm": "layernorm",
+        "epsilon": 1e-05,
+        "type": "per_head",
+        "across_tp": false,
+        "separate": true
+      },
+      "v_norm": null
+    },
+    "weights_restored_exactly": true,
+    "load_error": null
+  },
+  "rebased_head_per_head": {
+    "weight_shape": [
+      4,
+      16
+    ],
+    "stored_attention_norms": {
+      "qk_norm": {
+        "norm": "layernorm",
+        "epsilon": 1e-05,
+        "type": "per_head",
+        "across_tp": false,
+        "separate": true
+      },
+      "v_norm": null
+    },
+    "weights_restored_exactly": true,
+    "load_error": "qk_norm mismatch: checkpoint saved {'norm': 'layernorm', 'epsilon': 1e-05, 'type': 'per_head', 'across_tp': False, 'separate': True}, current config requests {'norm': 'layernorm', 'epsilon': 1e-05, 'type': 'per_head', 'across_tp': False, 'separate': True, 'weight_per_head': True}."
+  }
+}

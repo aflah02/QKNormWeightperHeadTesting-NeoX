@@ -1,0 +1,25 @@
+{
+  "shared": {
+    "saved_qk_settings": {
+      "norm": "layernorm",
+      "epsilon": 1e-05,
+      "type": "per_head",
+      "across_tp": false,
+      "separate": true
+    },
+    "tensors_restored_exactly": 8,
+    "mismatched_layout_error": "size mismatch for sequential.2.attention.q_layernorm.weight: copying a param with shape torch.Size([16]) from checkpoint, the shape in current model is torch.Size([4, 16])."
+  },
+  "per_head": {
+    "saved_qk_settings": {
+      "norm": "layernorm",
+      "epsilon": 1e-05,
+      "type": "per_head",
+      "across_tp": false,
+      "separate": true,
+      "weight_per_head": true
+    },
+    "tensors_restored_exactly": 8,
+    "mismatched_layout_error": "size mismatch for sequential.2.attention.q_layernorm.weight: copying a param with shape torch.Size([4, 16]) from checkpoint, the shape in current model is torch.Size([16])."
+  }
+}

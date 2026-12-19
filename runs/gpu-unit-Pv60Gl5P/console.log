@@ -1,0 +1,61 @@
+Python 3.10.12 Torch 2.3.0a0+ebedce2 CUDA 12.3 DeepSpeed 0.16.5+0c91f204 Transformers 4.51.3
+GPUs ['NVIDIA H100 PCIe', 'NVIDIA H100 PCIe']
+============================= test session starts ==============================
+platform linux -- Python 3.10.12, pytest-8.0.0, pluggy-1.4.0 -- /usr/bin/python
+hypothesis profile 'default' -> database=DirectoryBasedExampleDatabase('/tmp/tmp.2UGhheCYAH/.hypothesis/examples')
+rootdir: /tmp/tmp.2UGhheCYAH/tests
+configfile: pytest.ini
+plugins: shard-0.1.2, hypothesis-5.35.1, flakefinder-1.1.0, xdist-3.5.0, rerunfailures-13.0, xdoctest-1.0.2
+collecting ... collected 34 items
+Running 34 items in this shard: unit/test_qk_norm_weight_per_head.py::test_per_head_weights_accept_layernorm_and_rmsnorm[None-layernorm], unit/test_qk_norm_weight_per_head.py::test_per_head_weights_accept_layernorm_and_rmsnorm[None-rmsnorm], unit/test_qk_norm_weight_per_head.py::test_per_head_weights_accept_layernorm_and_rmsnorm[None-None], unit/test_qk_norm_weight_per_head.py::test_per_head_weights_accept_layernorm_and_rmsnorm[2-layernorm], unit/test_qk_norm_weight_per_head.py::test_per_head_weights_accept_layernorm_and_rmsnorm[2-rmsnorm], unit/test_qk_norm_weight_per_head.py::test_per_head_weights_accept_layernorm_and_rmsnorm[2-None], unit/test_qk_norm_weight_per_head.py::test_per_head_weights_reject_incompatible_options[overrides0-use_qk_norm=True], unit/test_qk_norm_weight_per_head.py::test_per_head_weights_reject_incompatible_options[overrides1-qk_norm_type='per_head'], unit/test_qk_norm_weight_per_head.py::test_per_head_weights_reject_incompatible_options[overrides2-qk_norm_separate=True], unit/test_qk_norm_weight_per_head.py::test_per_head_weights_reject_incompatible_options[overrides3-'non_parametric_layernorm'], unit/test_qk_norm_weight_per_head.py::test_per_head_weights_reject_incompatible_options[overrides4-'scalenorm'], unit/test_qk_norm_weight_per_head.py::test_per_head_weights_reject_incompatible_options[overrides5-'te_layernorm'], unit/test_qk_norm_weight_per_head.py::test_per_head_weights_reject_incompatible_options[overrides6-'te_rmsnorm'], unit/test_qk_norm_weight_per_head.py::test_per_head_weights_reject_incompatible_options[overrides7-layernorm_fusion=False], unit/test_qk_norm_weight_per_head.py::test_per_head_weights_reject_incompatible_options[overrides8-rmsnorm_fusion=False], unit/test_qk_norm_weight_per_head.py::test_fusion_of_the_other_norm_is_allowed, unit/test_qk_norm_weight_per_head.py::test_neox_args_validate_the_flag, unit/test_qk_norm_weight_per_head.py::test_per_head_layernorm_normalizes_each_head_with_its_own_weight[False], unit/test_qk_norm_weight_per_head.py::test_per_head_layernorm_normalizes_each_head_with_its_own_weight[True], unit/test_qk_norm_weight_per_head.py::test_per_head_layernorm_matches_shared_layernorm_per_head, unit/test_qk_norm_weight_per_head.py::test_per_head_layernorm_matches_hf_cohere_layernorm[4], unit/test_qk_norm_weight_per_head.py::test_per_head_layernorm_matches_hf_cohere_layernorm[2], unit/test_qk_norm_weight_per_head.py::test_per_head_rmsnorm_matches_rmsnorm_per_head, unit/test_qk_norm_weight_per_head.py::test_per_head_norms_keep_the_input_dtype, unit/test_qk_norm_weight_per_head.py::test_attention_learns_a_weight_per_query_and_key_head[layernorm-PerHeadLayerNorm-names0], unit/test_qk_norm_weight_per_head.py::test_attention_learns_a_weight_per_query_and_key_head[rmsnorm-PerHeadRMSNorm-names1], unit/test_qk_norm_weight_per_head.py::test_per_head_layernorm_bias_follows_use_bias_in_norms, unit/test_qk_norm_weight_per_head.py::test_per_head_weights_add_the_missing_parameters, unit/test_qk_norm_weight_per_head.py::test_flag_off_is_unchanged_and_equals_identical_head_weights, unit/test_qk_norm_weight_per_head.py::test_per_head_weights_are_sharded_not_hooked[1], unit/test_qk_norm_weight_per_head.py::test_per_head_weights_are_sharded_not_hooked[2], unit/test_qk_norm_weight_per_head.py::test_per_head_weights_are_optimized_like_norm_weights[sp], unit/test_qk_norm_weight_per_head.py::test_per_head_weights_are_optimized_like_norm_weights[mup], unit/test_qk_norm_weight_per_head.py::test_tp2_matches_tp1
+
+tests/unit/test_qk_norm_weight_per_head.py::test_per_head_weights_accept_layernorm_and_rmsnorm[None-layernorm] PASSED [  2%]
+tests/unit/test_qk_norm_weight_per_head.py::test_per_head_weights_accept_layernorm_and_rmsnorm[None-rmsnorm] PASSED [  5%]
+tests/unit/test_qk_norm_weight_per_head.py::test_per_head_weights_accept_layernorm_and_rmsnorm[None-None] PASSED [  8%]
+tests/unit/test_qk_norm_weight_per_head.py::test_per_head_weights_accept_layernorm_and_rmsnorm[2-layernorm] PASSED [ 11%]
+tests/unit/test_qk_norm_weight_per_head.py::test_per_head_weights_accept_layernorm_and_rmsnorm[2-rmsnorm] PASSED [ 14%]
+tests/unit/test_qk_norm_weight_per_head.py::test_per_head_weights_accept_layernorm_and_rmsnorm[2-None] PASSED [ 17%]
+tests/unit/test_qk_norm_weight_per_head.py::test_per_head_weights_reject_incompatible_options[overrides0-use_qk_norm=True] PASSED [ 20%]
+tests/unit/test_qk_norm_weight_per_head.py::test_per_head_weights_reject_incompatible_options[overrides1-qk_norm_type='per_head'] PASSED [ 23%]
+tests/unit/test_qk_norm_weight_per_head.py::test_per_head_weights_reject_incompatible_options[overrides2-qk_norm_separate=True] PASSED [ 26%]
+tests/unit/test_qk_norm_weight_per_head.py::test_per_head_weights_reject_incompatible_options[overrides3-'non_parametric_layernorm'] PASSED [ 29%]
+tests/unit/test_qk_norm_weight_per_head.py::test_per_head_weights_reject_incompatible_options[overrides4-'scalenorm'] PASSED [ 32%]
+tests/unit/test_qk_norm_weight_per_head.py::test_per_head_weights_reject_incompatible_options[overrides5-'te_layernorm'] PASSED [ 35%]
+tests/unit/test_qk_norm_weight_per_head.py::test_per_head_weights_reject_incompatible_options[overrides6-'te_rmsnorm'] PASSED [ 38%]
+tests/unit/test_qk_norm_weight_per_head.py::test_per_head_weights_reject_incompatible_options[overrides7-layernorm_fusion=False] PASSED [ 41%]
+tests/unit/test_qk_norm_weight_per_head.py::test_per_head_weights_reject_incompatible_options[overrides8-rmsnorm_fusion=False] PASSED [ 44%]
+tests/unit/test_qk_norm_weight_per_head.py::test_fusion_of_the_other_norm_is_allowed PASSED [ 47%]
+tests/unit/test_qk_norm_weight_per_head.py::test_neox_args_validate_the_flag PASSED [ 50%]
+tests/unit/test_qk_norm_weight_per_head.py::test_per_head_layernorm_normalizes_each_head_with_its_own_weight[False] PASSED [ 52%]
+tests/unit/test_qk_norm_weight_per_head.py::test_per_head_layernorm_normalizes_each_head_with_its_own_weight[True] PASSED [ 55%]
+tests/unit/test_qk_norm_weight_per_head.py::test_per_head_layernorm_matches_shared_layernorm_per_head PASSED [ 58%]
+tests/unit/test_qk_norm_weight_per_head.py::test_per_head_layernorm_matches_hf_cohere_layernorm[4] PASSED [ 61%]
+tests/unit/test_qk_norm_weight_per_head.py::test_per_head_layernorm_matches_hf_cohere_layernorm[2] PASSED [ 64%]
+tests/unit/test_qk_norm_weight_per_head.py::test_per_head_rmsnorm_matches_rmsnorm_per_head PASSED [ 67%]
+tests/unit/test_qk_norm_weight_per_head.py::test_per_head_norms_keep_the_input_dtype PASSED [ 70%]
+tests/unit/test_qk_norm_weight_per_head.py::test_attention_learns_a_weight_per_query_and_key_head[layernorm-PerHeadLayerNorm-names0] PASSED [ 73%]
+tests/unit/test_qk_norm_weight_per_head.py::test_attention_learns_a_weight_per_query_and_key_head[rmsnorm-PerHeadRMSNorm-names1] PASSED [ 76%]
+tests/unit/test_qk_norm_weight_per_head.py::test_per_head_layernorm_bias_follows_use_bias_in_norms PASSED [ 79%]
+tests/unit/test_qk_norm_weight_per_head.py::test_per_head_weights_add_the_missing_parameters PASSED [ 82%]
+tests/unit/test_qk_norm_weight_per_head.py::test_flag_off_is_unchanged_and_equals_identical_head_weights PASSED [ 85%]
+tests/unit/test_qk_norm_weight_per_head.py::test_per_head_weights_are_sharded_not_hooked[1] PASSED [ 88%]
+tests/unit/test_qk_norm_weight_per_head.py::test_per_head_weights_are_sharded_not_hooked[2] PASSED [ 91%]
+tests/unit/test_qk_norm_weight_per_head.py::test_per_head_weights_are_optimized_like_norm_weights[sp] PASSED [ 94%]
+tests/unit/test_qk_norm_weight_per_head.py::test_per_head_weights_are_optimized_like_norm_weights[mup] PASSED [ 97%]
+tests/unit/test_qk_norm_weight_per_head.py::test_tp2_matches_tp1 PASSED  [100%]
+
+=============================== warnings summary ===============================
+<string>:8
+  <string>:8: PytestDeprecationWarning: A private pytest class or function was used.
+
+unit/test_qk_norm_weight_per_head.py::test_per_head_weights_accept_layernorm_and_rmsnorm[None-layernorm]
+  /tmp/tmp.2UGhheCYAH/tests/conftest.py:43: UserWarning: Running test without verifying torch version, please provide an expected torch version with --torch_ver
+    warnings.warn(
+
+unit/test_qk_norm_weight_per_head.py::test_per_head_weights_accept_layernorm_and_rmsnorm[None-layernorm]
+  /tmp/tmp.2UGhheCYAH/tests/conftest.py:52: UserWarning: Running test without verifying cuda version, please provide an expected cuda version with --cuda_ver
+    warnings.warn(
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+------------------- generated xml file: /results/pytest.xml --------------------
+======================= 34 passed, 3 warnings in 33.44s ========================

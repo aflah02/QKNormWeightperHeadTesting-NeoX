@@ -1,0 +1,24 @@
+Python 3.10.12 Torch 2.3.0a0+ebedce2 CUDA 12.3 DeepSpeed 0.16.5+0c91f204 Transformers 4.51.3
+GPUs []
+[2026-12-19 20:08:32,096] [WARNING] [real_accelerator.py:194:get_accelerator] Setting accelerator to CPU. If you have GPU or other accelerator, we were unable to detect it.
+[2026-12-19 20:08:32,116] [INFO] [real_accelerator.py:239:get_accelerator] Setting ds_accelerator to cpu (auto detect)
+No CUDA runtime is found, using CUDA_HOME='/usr/local/cuda'
+Unable to import Mamba kernels. Install them from our requirements/requirements-mamba.txt,     or directly from https://github.com/state-spaces/mamba
+Source /tmp/tmp.evZQzeZBvf/megatron/model/transformer.py
+[2026-12-19 20:08:44,459] [WARNING] [real_accelerator.py:194:get_accelerator] Setting accelerator to CPU. If you have GPU or other accelerator, we were unable to detect it.
+[2026-12-19 20:08:44,472] [INFO] [real_accelerator.py:239:get_accelerator] Setting ds_accelerator to cpu (auto detect)
+No CUDA runtime is found, using CUDA_HOME='/usr/local/cuda'
+Unable to import Mamba kernels. Install them from our requirements/requirements-mamba.txt,     or directly from https://github.com/state-spaces/mamba
+Source /tmp/tmp.D7CRE2clLb/megatron/model/transformer.py
+PASS kv=2 off identical output, KV cache, input and parameter gradients
+PASS kv=2 shared identical output, KV cache, input and parameter gradients
+PASS kv=2 separate identical output, KV cache, input and parameter gradients
+PASS kv=2 across identical output, KV cache, input and parameter gradients
+PASS kv=4 off identical output, KV cache, input and parameter gradients
+PASS kv=4 shared identical output, KV cache, input and parameter gradients
+PASS kv=4 separate identical output, KV cache, input and parameter gradients
+PASS kv=4 across identical output, KV cache, input and parameter gradients
+Running 4 items in this shard
+....                                                                     [100%]
+-------------------- generated xml file: /results/cache.xml --------------------
+4 passed in 7.15s

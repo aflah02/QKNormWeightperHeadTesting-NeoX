@@ -1,0 +1,3 @@
+{
+  "rejected": "The 'neox' Hugging Face export does not support qk_norm_weight_per_head=True. It would discard the learned per-head query and key normalization parameters."
+}

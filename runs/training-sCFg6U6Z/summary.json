@@ -1,0 +1,109 @@
+{
+  "tp1_layernorm": {
+    "losses": [
+      10.84997,
+      10.63887,
+      10.19757
+    ],
+    "resume_loss": 10.19757,
+    "max_resume_weight_delta": 0.0,
+    "weights": {
+      "/sequential.2.attention.q_layernorm.weight": {
+        "shape": [
+          4,
+          32
+        ],
+        "max_update": 0.02081143856048584
+      },
+      "/sequential.2.attention.q_layernorm.bias": {
+        "shape": [
+          4,
+          32
+        ],
+        "max_update": 0.020233280956745148
+      },
+      "/sequential.2.attention.k_layernorm.weight": {
+        "shape": [
+          4,
+          32
+        ],
+        "max_update": 0.02099764347076416
+      },
+      "/sequential.2.attention.k_layernorm.bias": {
+        "shape": [
+          4,
+          32
+        ],
+        "max_update": 0.02080230973660946
+      },
+      "/sequential.3.attention.q_layernorm.weight": {
+        "shape": [
+          4,
+          32
+        ],
+        "max_update": 0.020201563835144043
+      },
+      "/sequential.3.attention.q_layernorm.bias": {
+        "shape": [
+          4,
+          32
+        ],
+        "max_update": 0.019750365987420082
+      },
+      "/sequential.3.attention.k_layernorm.weight": {
+        "shape": [
+          4,
+          32
+        ],
+        "max_update": 0.020573019981384277
+      },
+      "/sequential.3.attention.k_layernorm.bias": {
+        "shape": [
+          4,
+          32
+        ],
+        "max_update": 0.020713910460472107
+      }
+    },
+    "mismatched_resume_error": "size mismatch for sequential.2.attention.q_layernorm.weight: copying a param with shape torch.Size([4, 32]) from checkpoint, the shape in current model is torch.Size([32])."
+  },
+  "tp2_rmsnorm": {
+    "losses": [
+      10.86618,
+      10.64851,
+      10.09709
+    ],
+    "resume_loss": 10.09709,
+    "max_resume_weight_delta": 0.0,
+    "weights": {
+      "02/attention.q_layernorm.scale": {
+        "shape": [
+          4,
+          32
+        ],
+        "max_update": 0.0234375
+      },
+      "02/attention.k_layernorm.scale": {
+        "shape": [
+          2,
+          32
+        ],
+        "max_update": 0.0234375
+      },
+      "03/attention.q_layernorm.scale": {
+        "shape": [
+          4,
+          32
+        ],
+        "max_update": 0.0234375
+      },
+      "03/attention.k_layernorm.scale": {
+        "shape": [
+          2,
+          32
+        ],
+        "max_update": 0.0234375
+      }
+    }
+  }
+}

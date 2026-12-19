@@ -1,0 +1,28 @@
+{
+  "saved_qk_tensors": [
+    "sequential.2.attention.k_layernorm.bias",
+    "sequential.2.attention.k_layernorm.weight",
+    "sequential.2.attention.q_layernorm.bias",
+    "sequential.2.attention.q_layernorm.weight",
+    "sequential.3.attention.k_layernorm.bias",
+    "sequential.3.attention.k_layernorm.weight",
+    "sequential.3.attention.q_layernorm.bias",
+    "sequential.3.attention.q_layernorm.weight"
+  ],
+  "token_ids": [
+    11,
+    45,
+    38,
+    97,
+    55,
+    8,
+    24,
+    12,
+    19,
+    72,
+    35,
+    90
+  ],
+  "max_abs_logit_difference": 0.32503825426101685,
+  "max_abs_logit_difference_qk_disabled": 2.384185791015625e-07
+}

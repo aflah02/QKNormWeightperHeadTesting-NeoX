@@ -1,0 +1,88 @@
+diff --git a/megatron/checkpointing.py b/megatron/checkpointing.py
+index 177627c..5fb1fd7 100644
+--- a/megatron/checkpointing.py
++++ b/megatron/checkpointing.py
+@@ -69,6 +69,9 @@ def _attention_norm_settings(neox_args):
+             "non_parametric_rmsnorm",
+         ):
+             settings[name]["separate"] = neox_args.qk_norm_separate
++            # Older checkpoints with shared head weights omit this key.
++            if neox_args.qk_norm_weight_per_head:
++                settings[name]["weight_per_head"] = True
+     return settings
+ 
+ 
+diff --git a/tests/unit/test_qk_norm_weight_per_head.py b/tests/unit/test_qk_norm_weight_per_head.py
+index 8009fab..8bfb775 100644
+--- a/tests/unit/test_qk_norm_weight_per_head.py
++++ b/tests/unit/test_qk_norm_weight_per_head.py
+@@ -130,6 +130,18 @@ def test_neox_args_validate_the_flag():
+         neox_args(use_qk_norm=True, qk_norm_weight_per_head=True)
+ 
+ 
++@pytest.mark.parametrize("architecture", ["neox", "llama", "mistral"])
++@pytest.mark.parametrize("key", ["qk_norm_weight_per_head", "qk-norm-weight-per-head"])
++def test_hf_export_rejects_per_head_weights(architecture, key):
++    from tools.ckpts.convert_neox_to_hf import create_config
++
++    config = {key: True, "use_bias_in_attn_linear": "none"}
++    with pytest.raises(
++        NotImplementedError, match=f"'{architecture}'.*qk_norm_weight_per_head"
++    ):
++        create_config(config, architecture=architecture)
++
++
+ # --- The per-head norms ---------------------------------------------------------------
+ 
+ 
+diff --git a/tests/unit/test_v_norm.py b/tests/unit/test_v_norm.py
+index bd4f787..bd86e29 100644
+--- a/tests/unit/test_v_norm.py
++++ b/tests/unit/test_v_norm.py
+@@ -247,6 +247,29 @@ def test_checkpoint_checks_learned_qk_norm_sharing(checkpoint_model):
+         load_checkpoint(requested, checkpoint_model, None, None)
+ 
+ 
++@pytest.mark.parametrize("weight_per_head", [False, True])
++def test_checkpoint_checks_qk_norm_weight_per_head(checkpoint_model, weight_per_head):
++    args = _neox_args(
++        use_qk_norm=True,
++        qk_norm_separate=True,
++        qk_norm_weight_per_head=weight_per_head,
++        no_save_rng=True,
++        no_load_rng=True,
++    )
++    save_ds_checkpoint(1, checkpoint_model, args)
++    _, state = checkpoint_model.load_checkpoint.return_value
++    qk_norm = state["attention_norms"]["qk_norm"]
++    if weight_per_head:
++        assert qk_norm["weight_per_head"] is True
++    else:
++        assert "weight_per_head" not in qk_norm
++
++    assert load_checkpoint(args, checkpoint_model, None, None) == 1
++    args.qk_norm_weight_per_head = not weight_per_head
++    with pytest.raises(ValueError, match="qk_norm.*weight_per_head"):
++        load_checkpoint(args, checkpoint_model, None, None)
++
++
+ # ---------------------------------------------------------------------------
+ # Non-parametric RMSNorm
+ # ---------------------------------------------------------------------------
+diff --git a/tools/ckpts/convert_neox_to_hf.py b/tools/ckpts/convert_neox_to_hf.py
+index 5860721..94fff79 100644
+--- a/tools/ckpts/convert_neox_to_hf.py
++++ b/tools/ckpts/convert_neox_to_hf.py
+@@ -312,6 +312,12 @@ def create_config(neox_config, architecture="neox", is_rm=False, pad_token_id=-1
+             f"'{architecture}' export: its HF model class uses the same bias "
+             "setting for the Q/K/V and attention output projections."
+         )
++    if get_key(neox_config, "qk_norm_weight_per_head", False):
++        raise NotImplementedError(
++            f"The '{architecture}' Hugging Face export does not support "
++            "qk_norm_weight_per_head=True. It would discard the learned "
++            "per-head query and key normalization parameters."
++        )
+     if get_key(neox_config, "use_v_norm", False):
+         raise NotImplementedError(
+             f"use_v_norm=True is not supported by the '{architecture}' export: "
